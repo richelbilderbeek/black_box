@@ -13,6 +13,7 @@ nav = [
 # To run the game in the website via Processing 2 without any libraries
 # Will run a version without any libraries
 extra_javascript = [
+  "javascripts/goatcounter.js",
   "https://cdnjs.cloudflare.com/ajax/libs/processing.js/1.6.6/processing.min.js",
   "javascripts/pde-loader.js",
 ]
