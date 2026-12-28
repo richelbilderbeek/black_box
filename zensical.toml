@@ -7,7 +7,8 @@ edit_uri = "blob/main/docs/"
 nav = [
   { "Start" = "README.md"},
   "game/README.md",
-  "game_without_libraries/README.md"
+  "game_without_libraries/README.md",
+  { "Devlog" = "devlog.md" },
 ]
 
 # To run the game in the website via Processing 2 without any libraries
