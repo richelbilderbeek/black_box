@@ -1,0 +1,41 @@
+# Upload the version of Black Box that is playable in a web browser
+# to https://richelbilderbeek.itch.io/black-box
+#
+# Needs the repository secret BUTLER_API_KEY,
+# from https://itch.io/user/settings/api-keys
+name: Release to itch.io
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/release_itch.yaml
+      - docs/game_without_libraries/game_without_libraries.pde
+      - scripts/create_itch_build.sh
+
+jobs:
+  release_itch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check that the itch.io API key is set
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+        run: |
+          if [ -z "$BUTLER_API_KEY" ]; then
+            echo "::error::Add the repository secret BUTLER_API_KEY"
+            exit 1
+          fi
+      - run: ./scripts/create_itch_build.sh
+      - name: Install butler
+        run: |
+          curl -sSL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d butler
+          chmod +x butler/butler
+          ./butler/butler -V
+      - name: Upload to itch.io
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+        run: ./butler/butler push itch_build richelbilderbeek/black-box:html5

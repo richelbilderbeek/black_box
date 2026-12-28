@@ -1,6 +1,7 @@
 # Black Box
 
 - [Go to the nicely rendered website](https://richelbilderbeek.github.io/black_box/).
+- [Play the version without sound at itch.io](https://richelbilderbeek.itch.io/black-box).
 
 The game can be found in the folder `docs/game`.
 
