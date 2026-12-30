@@ -1,0 +1,86 @@
+/* The theme of the website matches the theme of the game:
+   black and white, with the black box of the game */
+
+:root {
+  --md-primary-fg-color: #000;
+  --md-primary-fg-color--light: #333;
+  --md-primary-fg-color--dark: #000;
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #666;
+}
+
+.md-footer,
+.md-footer-meta {
+  background: #000;
+}
+
+/* Black text, as in the game */
+.md-typeset h1 {
+  position: relative;
+  color: #000;
+  min-height: 2.4rem;
+  padding: 0.3rem 0 0 3.1rem;
+}
+
+/* The page title has the black box. Point at it to shake it */
+.md-typeset h1::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url("../black_box.svg") no-repeat center / contain;
+}
+
+@keyframes shake {
+  25% { transform: translate(-0.25rem, 0.1rem); }
+  50% { transform: translate(0.3rem, 0); }
+  75% { transform: translate(-0.1rem, 0.25rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .md-typeset h1:hover::before {
+    animation: shake 0.3s linear infinite;
+  }
+}
+
+.md-typeset h2 {
+  border-bottom: 0.15rem solid #000;
+}
+
+.md-content__inner.md-typeset a:not(.headerlink):not(.md-content__button) {
+  color: #000;
+  text-decoration: underline;
+}
+
+.md-nav__item .md-nav__link--active {
+  color: #000;
+  font-weight: 700;
+}
+
+/* Lists have black boxes as bullets */
+.md-typeset ul:not([class]) > li {
+  list-style: none;
+  position: relative;
+}
+
+.md-typeset ul:not([class]) > li::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  top: 0.35em;
+  width: 0.6rem;
+  height: 0.6rem;
+  background: url("../black_box.svg") no-repeat center / contain;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #000;
+  color: #fff;
+}
+
+canvas.pde {
+  border: 0.05rem solid #000;
+}

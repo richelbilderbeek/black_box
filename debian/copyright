@@ -1,0 +1,84 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Black Box
+Source: https://github.com/richelbilderbeek/black_box
+
+Files: *
+Copyright: 2018-2026 Richèl Bilderbeek
+License: GPL-3+
+
+Files: build/core.jar
+Copyright: 2012-2023 The Processing Foundation
+ 2004-2012 Ben Fry and Casey Reas
+ 2001-2004 Massachusetts Institute of Technology
+License: LGPL-2.1
+Comment: From Processing 4.3, https://github.com/processing/processing4
+
+Files: docs/game/data/240313__greenvwbeetle__marble-drop.wav
+Copyright: D.S.G. (greenvwbeetle)
+License: CC0-1.0
+Comment: From https://freesound.org/people/greenvwbeetle/sounds/240313/
+
+Files: docs/game/data/334223__jradcoolness__marble-rolling.wav
+Copyright: jradcoolness
+License: CC0-1.0
+Comment: From https://freesound.org/people/jradcoolness/sounds/334223/
+
+Files: minim/*
+Copyright: 2007-2023 Damien Di Fede and Anderson Mills
+License: LGPL-3
+Comment: From https://github.com/ddf/Minim
+
+Files: minim/library/jl1.0.1.jar minim/library/mp3spi1.9.5.jar minim/library/tritonus_aos.jar minim/library/tritonus_share.jar
+Copyright: 1999-2010 JavaZOOM, Matthias Pfisterer and Florian Bomers
+License: LGPL-2+
+Comment: These libraries are part of Minim: JLayer, MP3SPI and Tritonus
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the full text of the GNU General Public
+ License version 3 can be found in the file
+ `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-2.1
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Lesser General Public License version 2.1,
+ as published by the Free Software Foundation.
+ .
+ On Debian systems, the full text of the GNU Lesser General Public
+ License version 2.1 can be found in the file
+ `/usr/share/common-licenses/LGPL-2.1'.
+
+License: LGPL-3
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Lesser General Public License version 3,
+ as published by the Free Software Foundation.
+ .
+ On Debian systems, the full text of the GNU Lesser General Public
+ License version 3 can be found in the file
+ `/usr/share/common-licenses/LGPL-3'.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Library General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ On Debian systems, the full text of the GNU Library General Public
+ License version 2 can be found in the file
+ `/usr/share/common-licenses/LGPL-2'.
+
+License: CC0-1.0
+ To the extent possible under law, the maker of this sound has waived all
+ copyright and related or neighboring rights to it.
+ .
+ On Debian systems, the full text of the CC0 1.0 Universal license can be
+ found in the file `/usr/share/common-licenses/CC0-1.0'.

@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+# './build.sh' has built the game already
+override_dh_auto_clean override_dh_auto_configure override_dh_auto_build override_dh_auto_test:
+
+override_dh_auto_install:
+	install -D debian/black_box.sh debian/black-box/usr/games/black_box
+	install -D -m 644 --target-directory=debian/black-box/usr/share/black-box build/*.jar
+	install -D -m 644 debian/black-box.desktop debian/black-box/usr/share/applications/black-box.desktop
+	install -D -m 644 docs/black_box.svg debian/black-box/usr/share/icons/hicolor/scalable/apps/black-box.svg

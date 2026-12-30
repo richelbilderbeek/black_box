@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<!-- The black box of the game, with its opening. The edge makes it visible on black -->
+<rect x="1" y="1" width="62" height="62" fill="#000" stroke="#888"/>
+<circle cx="32" cy="62" r="5" fill="#fff"/>
+</svg>

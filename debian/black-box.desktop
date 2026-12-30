@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Black Box
+GenericName=Marble game with sounds
+Comment=Shake the marble out of the black box, using your ears
+Exec=/usr/games/black_box
+Icon=black-box
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=marble;box;maze;sound;

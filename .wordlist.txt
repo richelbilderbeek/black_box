@@ -69,3 +69,14 @@ seaborn
 NAISS
 Devlog
 devlog
+Ayliffe
+Bilderbeek's
+Freesound
+GPL
+GoatCounter
+Zensical
+codecov
+greenvwbeetle
+jradcoolness
+js
+richelbilderbeek

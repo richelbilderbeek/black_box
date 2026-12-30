@@ -1,6 +1,6 @@
-# Game without libraries
+# Play Black Box
 
-This is Black Box without libraries.
+This is Black Box without sound.
 
 To play, click on the area below this line and/or refresh this webpage.
 

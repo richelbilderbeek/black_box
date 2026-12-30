@@ -1,0 +1,17 @@
+Source: black-box
+Section: games
+Priority: optional
+Maintainer: Richèl Bilderbeek <richel@richelbilderbeek.nl>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://richelbilderbeek.github.io/black_box/
+Vcs-Git: https://github.com/richelbilderbeek/black_box.git
+Vcs-Browser: https://github.com/richelbilderbeek/black_box
+Rules-Requires-Root: no
+
+Package: black-box
+Architecture: all
+Depends: ${misc:Depends}, default-jre (>= 2:1.17), fonts-dejavu-core
+Description: game in which you shake a marble out of a black box
+ Move the mouse to shake the black box
+ and use your ears to find out where the marble is.

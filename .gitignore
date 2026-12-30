@@ -8,3 +8,20 @@ application.macosx
 sketchbook/
 site/
 itch_build
+
+# Created by download_processing.sh, download_minim.sh, build.sh and test.sh
+/processing-4.3
+/processing.tgz
+/minim/
+/build/
+
+# Generated when building the website
+/docs/black_box.deb
+/docs/black_box_windows.zip
+
+# Generated when building the Debian package
+/debian/.debhelper/
+/debian/black-box/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars

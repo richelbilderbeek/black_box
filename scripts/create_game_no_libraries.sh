@@ -2,11 +2,11 @@
 # Removes the Minim library code from a Processing sketch.
 #
 #
-# Usage: 
-#   
-#  ./scripts/remove_libraries.sh
-input="game/game.pde"
-output="game_without_libraries/game_without_libraries.pde"
+# Usage, from the project root:
+#
+#   ./scripts/create_game_no_libraries.sh
+input="docs/game/game.pde"
+output="docs/game_without_libraries/game_without_libraries.pde"
 
 awk '
   /^final int player_width = 600;/          { sub(/600/, "200") }

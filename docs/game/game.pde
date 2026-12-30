@@ -65,8 +65,8 @@ void draw()
   }
   if (millis() > t_roll)
   {
-    roll.play();
-    roll.rewind();
+    //There is no player when the computer has no sound
+    if (roll != null) { roll.play(); roll.rewind(); }
     t_roll = 1000000000;
     t_pock = millis() + 100 + int(random(0, 400));
   }
@@ -80,8 +80,7 @@ void draw()
   }
   if (millis() > t_pock)
   {
-    pock.play();
-    pock.rewind();
+    if (pock != null) { pock.play(); pock.rewind(); }
     t_pock = 1000000000;
   }
 }

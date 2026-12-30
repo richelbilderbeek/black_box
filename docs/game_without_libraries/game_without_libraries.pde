@@ -23,7 +23,8 @@ void draw()
   if (!started)
   {
     background(255);
-    stroke(0); fill(0);
+    stroke(0);
+    fill(0);
     textSize(20);
     text("Generating maze", width / 2, height / 2);
     if (millis() > 2300) started = true;
@@ -52,6 +53,7 @@ void draw()
   }
   if (millis() > t_roll)
   {
+    //There is no player when the computer has no sound
     t_roll = 1000000000;
     t_pock = millis() + 100 + int(random(0, 400));
   }

@@ -6,8 +6,10 @@ edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
-  "game/README.md",
-  "game_without_libraries/README.md",
+  { "Play" = "game_without_libraries/README.md" },
+  { "Game with sound" = "game/README.md" },
+  { "Screenshots" = "screenshots.md" },
+  { "Requirements" = "requirements.md" },
   { "Devlog" = "devlog.md" },
 ]
 
@@ -17,6 +19,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
   "https://cdnjs.cloudflare.com/ajax/libs/processing.js/1.6.6/processing.min.js",
   "javascripts/pde-loader.js",
+]
+
+# The theme of the website matches the theme of the game
+extra_css = [
+  "stylesheets/black_box.css",
 ]
 # To run the game in the website via Processing 3
 # DOES NOT WORK
@@ -28,10 +35,10 @@ extra_javascript = [
 [project.theme]
 # https://zensical.org/docs/setup/basics/?h=theme#theme-variant
 variant = "classic"
-palette.primary = "orange"
+palette.primary = "custom"
 
-favicon = "r_written.svg"
-logo = "r_written.svg"
+favicon = "black_box.svg"
+logo = "black_box.svg"
 
 # https://zensical.org/docs/setup/language/
 language = "en"
